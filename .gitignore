@@ -26,6 +26,14 @@ dataset_inference/
 dataset_inference_clean/
 feature_viz/
 
+# ignore model checkpoints (downloaded at runtime)
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+skeleton/
+skin/
+
 # Distribution / packaging
 dist/
 build/

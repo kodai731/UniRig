@@ -362,7 +362,7 @@ class UniRigSkin(ModelSpec):
             ptv3_input = {
                 'coord': vertices.reshape(-1, 3),
                 'feat': feat.reshape(-1, 9),
-                'offset': torch.tensor(batch['offset']),
+                'offset': torch.as_tensor(batch['offset'], device=vertices.device),
                 'grid_size': self.grid_size,
             }
             if not self.training:

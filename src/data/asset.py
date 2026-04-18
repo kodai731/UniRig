@@ -82,7 +82,7 @@ class Asset(Exporter):
     # pose matrix for skinning loss calculation, shape (J, 4, 4)
     pose_matrix: Union[ndarray, None]=None
     
-    meta: Union[Dict[str, ...], None]=None
+    meta: Union[Dict[str, object], None]=None
     
     @property
     def N(self):
